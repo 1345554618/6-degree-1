@@ -1,0 +1,5 @@
+{
+  "name": "Social Earth | 3D Visualization Dashboard",
+  "description": "A futuristic social network visualization platform based on the six degrees of separation concept, featuring real-time node mapping, relationship management, and optimized pathfinding.",
+  "requestFramePermissions": []
+}
